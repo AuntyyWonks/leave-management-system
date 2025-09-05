@@ -1,0 +1,47 @@
+# spring:
+#   main:
+#     allow-bean-definition-overriding: true
+    
+  # Database configuration
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: ""
+    # driver-class-name: org.h2.Driver
+    
+  # JPA/Hibernate configuration
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+    # properties:
+    #   hibernate:
+    #     dialect: org.hibernate.dialect.H2Dialect
+    #     format_sql: false
+    open-in-view: false
+    
+  # H2 Console
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      
+  # # Security auto-configuration exclusions for tests
+  # autoconfigure:
+  #   exclude:
+  #     - org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
+  #     - org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration
+
+# # Logging configuration for tests
+# logging:
+#   level:
+#     org.springframework: WARN
+#     org.hibernate: WARN
+#     com.Impact.vacationLeaveManagement: DEBUG
+#     org.springframework.security: WARN
+#     org.springframework.boot.autoconfigure: WARN
+
+# H2 logging configuration
+  logging:
+    level:
+    com.Impact.vacationLeaveManagement: DEBUG
