@@ -90,7 +90,7 @@ src/main/java/com/Impact/vacationLeaveManagement/
 
 ```bash
 # Clone the repository
-git clone git clone http://impact-awbdbp@git.codesubmit.io/impact/time-off-requester-fivhgw
+git clone git@github.com:AuntyyWonks/leave-management-system.git
 cd vacation-leave-management
 
 # Clean and compile
